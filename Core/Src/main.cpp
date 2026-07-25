@@ -68,7 +68,8 @@ char tx_buff[64]; //dont delete me
 // One-shot power-on test for a 3 V ERM. Library B is the starting choice for
 // a fast motor (roughly 40-60 ms rise and 5-15 ms brake time).
 #define DRV2605L_PLAY_ALL 1
-DRV2605L haptic(&hi2c1, DRV2605L::Actuator::ERM, DRV2605L::Library::ErmB);
+//DRV2605L haptic(&hi2c1, DRV2605L::Actuator::ERM, DRV2605L::Library::ErmB);
+DRV2605L haptic(&hi2c1, DRV2605L::Actuator::LRA, DRV2605L::Library::Lra);
 HAL_StatusTypeDef haptic_status = HAL_ERROR;
 
 // A useful survey of short, strong ERM effects. The loop plays one every 2 s.
